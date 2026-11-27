@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dados do site e do painel local do Putz, Imagina!, integrações, armazenamento e revogação de acesso.">
+  <meta name="theme-color" content="#100c18">
+  <title>Política de Privacidade | Putz, Imagina!</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html"><img src="logo.png" width="36" height="36" alt=""><span>Putz, <em>Imagina!</em></span></a>
+      <nav aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="termos.html">Termos</a>
+        <a href="privacidade.html" aria-current="page">Privacidade</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1" class="shell document">
+    <header class="document-heading">
+      <h1>Política de Privacidade</h1>
+      <p>Como o aplicativo Putz Imagina e o site institucional tratam dados.</p>
+      <p class="document-date">Última atualização em <time datetime="2026-11-27">27 de novembro de 2026</time>.</p>
+    </header>
+    <div class="document-body">
+      <section>
+        <h2>Responsável pelo tratamento</h2>
+        <p>Vitor Andre Suzuki é o responsável pelo tratamento dos dados no aplicativo Putz Imagina. O contato para solicitações de privacidade é <a href="mailto:putzimagina@gmail.com">putzimagina@gmail.com</a>.</p>
+      </section>
+      <section>
+        <h2>Visitas ao site institucional</h2>
+        <p>Estas páginas são estáticas e funcionam sem cadastro, formulários, cookies próprios ou ferramentas de análise de visitas. Na hospedagem pelo GitHub Pages, o GitHub registra o endereço IP dos visitantes para fins de segurança. Consulte a <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">documentação de privacidade do GitHub Pages</a>.</p>
+      </section>
+      <section>
+        <h2>Dados consultados e finalidade</h2>
+        <p>O painel usa as informações para identificar contas e publicações, acompanhar o desempenho dos vídeos e exibir comentários quando consultados. As APIs retornam dados conforme as permissões concedidas e a disponibilidade de cada serviço.</p>
+        <ul>
+          <li><strong>YouTube.</strong> A YouTube Data API consulta o identificador e o nome do canal, inscritos quando disponíveis, e dados dos vídeos vinculados, como identificador, data de publicação, visibilidade, visualizações, curtidas e contagem de comentários. A YouTube Analytics API consulta visualizações, compartilhamentos, tempo de exibição, duração média, percentual assistido e curvas de retenção. Consulte a <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>.</li>
+          <li><strong>Instagram.</strong> A API Graph da Meta consulta identificadores, link e tipo da publicação, contagem de seguidores da conta profissional e métricas dos Reels vinculados, como visualizações, curtidas, contagem de comentários, alcance, compartilhamentos e tempo médio de exibição.</li>
+          <li><strong>Comentários no YouTube e no Instagram.</strong> Ao abrir a consulta, o painel pode receber o nome exibido ou de usuário, o texto e a data do comentário. Esses resultados ficam no cache em memória para exibição, sem gravação no histórico de métricas.</li>
+          <li><strong>TikTok.</strong> Na operação atual, links e métricas são registrados manualmente. A consulta pela Display API está em desenvolvimento. Se autorizada e configurada, a integração poderá consultar seguidores e, para vídeos vinculados, identificador, link, visualizações, curtidas e contagens de comentários e compartilhamentos.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Armazenamento local e retenção</h2>
+        <p>O computador que executa o painel mantém os vídeos e arquivos de produção, o catálogo, as aprovações, os históricos de publicação, os vínculos com as plataformas e as medições. O sistema não aplica um prazo geral de exclusão automática a esses registros. Há rotinas específicas para os seguintes dados e arquivos:</p>
+        <ul>
+          <li><strong>Métricas do YouTube.</strong> Durante a coleta, o painel remove as medições dos grupos cuja última coleta foi há mais de 30 dias. Esse prazo conta da coleta mais recente de cada grupo. O painel também remove medições de vídeos vinculados que deixaram de atender aos critérios de consulta e remove medições da integração correspondente quando a revogação é detectada.</li>
+          <li><strong>Métricas do Instagram e registros do TikTok.</strong> As medições do Instagram e os dados inseridos manualmente para o TikTok permanecem no histórico local sem prazo de exclusão automática definido no aplicativo.</li>
+          <li><strong>Cache em memória.</strong> Os comentários podem ser reutilizados por 15 minutos, ou por até duas horas se houver falha temporária ou limite de consultas. As curvas de retenção do YouTube podem ser reutilizadas por 30 minutos. Esses intervalos regem a reutilização. As entradas saem por substituição, limite de capacidade ou encerramento do processo.</li>
+          <li><strong>Arquivos temporários locais.</strong> O painel remove arquivos intermediários de envio e montagem ao concluir a operação ou tratar uma falha. Uma interrupção abrupta pode deixar arquivos residuais. O aplicativo não define uma varredura geral por idade para esses resíduos.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Credenciais de integração</h2>
+        <p>O painel usa autorizações concedidas pelas plataformas. As credenciais ficam em arquivos de configuração locais ou em variáveis de ambiente. As credenciais OAuth do Google e, quando configurada, a autorização renovada do TikTok são gravadas em arquivos locais sem criptografia aplicada pelo próprio aplicativo. A proteção desses arquivos depende das permissões do computador e do acesso à instalação.</p>
+        <p>A validade da autorização depende da plataforma. Quando disponível, o painel usa a renovação prevista pelo serviço. A expiração ou revogação do acesso não apaga automaticamente os arquivos de credenciais na instalação. Esses arquivos devem permanecer restritos à operação do painel.</p>
+      </section>
+      <section>
+        <h2>Serviços externos e compartilhamento</h2>
+        <p>Nos envios aprovados, o YouTube recebe o vídeo e os metadados de publicação. Para Reels, o painel envia uma cópia do vídeo ao Cloudinary e fornece à Meta o link dessa cópia e os dados necessários à publicação. As plataformas também recebem os identificadores e os parâmetros necessários às consultas autorizadas.</p>
+        <p>Após registrar a confirmação da publicação pela Meta, o painel tenta excluir a cópia no Cloudinary. Em caso de falha, uma nova tentativa para o mesmo arquivo pode ocorrer após pelo menos 15 minutos, enquanto a automação estiver em funcionamento. Envios sem confirmação não entram nessa rotina e podem requerer exclusão manual. O aplicativo não define um prazo máximo para essas cópias.</p>
+        <p>Consulte as políticas da <a href="https://www.facebook.com/privacy/policy/">Meta</a>, do <a href="https://cloudinary.com/privacy">Cloudinary</a> e do <a href="https://www.tiktok.com/legal/page/row/privacy-policy/en" hreflang="en">TikTok (em inglês)</a>.</p>
+      </section>
+      <section id="permissoes">
+        <h2>Como revogar autorizações</h2>
+        <ul>
+          <li><strong>YouTube.</strong> Nas <a href="https://security.google.com/settings/security/permissions">configurações de segurança da Conta do Google</a>, selecione a conexão do aplicativo e remova o acesso. Verifique as autorizações usadas para envio e para o YouTube Analytics.</li>
+          <li><strong>Instagram.</strong> Nas configurações da Meta usadas para conceder o acesso, localize a integração vinculada à conta profissional e remova o acesso correspondente.</li>
+          <li><strong>TikTok.</strong> Se houver autorização da Display API, no TikTok abra <strong>Configurações e privacidade</strong>, acesse as permissões de aplicativos e serviços e remova o acesso do aplicativo.</li>
+        </ul>
+        <p>As operações que dependem da autorização revogada ficam indisponíveis até nova autorização. Para pedir a exclusão de registros locais, use o procedimento abaixo.</p>
+      </section>
+      <section id="direitos">
+        <h2>Direitos e solicitações pela LGPD</h2>
+        <p>Nos casos previstos na Lei Geral de Proteção de Dados Pessoais, você pode pedir confirmação do tratamento, acesso, correção, informação sobre compartilhamento, anonimização, bloqueio ou eliminação de dados, além dos demais direitos do art. 18 da lei.</p>
+        <p>Para solicitar acesso, correção ou exclusão, escreva para <a href="mailto:putzimagina@gmail.com">putzimagina@gmail.com</a> com o assunto “Privacidade”. Indique o pedido e, se souber, a plataforma e o link do conteúdo ou comentário relacionado. Envie apenas as informações necessárias e mantenha senhas e credenciais em sigilo. Caso seja preciso confirmar sua identidade ou seu vínculo com os dados, o responsável poderá solicitar informações adicionais por e-mail.</p>
+        <p>O responsável avalia o pedido quanto aos dados tratados pelo aplicativo, observadas as condições e exceções legais. Para solicitar alterações ou exclusão na própria plataforma, use os canais de privacidade do serviço correspondente. Consulte a <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm">Lei Geral de Proteção de Dados Pessoais</a>.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="index.html"><img src="logo.png" width="36" height="36" alt=""><span>Putz, <em>Imagina!</em></span></a>
+      <nav aria-label="Documentos do site">
+        <a href="termos.html">Termos de Serviço</a>
+        <a href="privacidade.html">Política de Privacidade</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
